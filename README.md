@@ -5,6 +5,10 @@ about your system and helps you run and fix things. It knows your distro, packag
 and init system (Gentoo, Void, Arch and derivatives, Debian/Ubuntu/Mint), and works with
 the AI provider of your choice.
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="Lutra in a terminal: it runs uptime on its own in auto mode, then asks you to type yes before a sudo command" width="760">
+</p>
+
 ## Install
 
 ```sh
