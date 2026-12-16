@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lutra"
+version = "0.1.0"
+description = "A small, fast terminal assistant for Linux, with an otter. Works with any AI provider. :3"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+keywords = ["linux", "terminal", "assistant", "cli", "llm"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = [
+    "openai>=1.40",
+    "rich>=13.7",
+    "prompt_toolkit>=3.0.43",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+lutra = "lutra.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lutra"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: hits the real DeepSeek API (needs DEEPSEEK_API_KEY)"]
