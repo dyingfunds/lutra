@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-white.svg">
+    <img src="docs/logo-black.svg" alt="Lutra's logo, a low-poly river otter" width="150">
+  </picture>
+</p>
+
 # Lutra :3
 
 A small, fast terminal assistant for Linux. Lutra is a river otter who answers questions
