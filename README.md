@@ -8,7 +8,7 @@ the AI provider of your choice.
 ## Install
 
 ```sh
-pipx install git+https://github.com/<you>/lutra    # or, from a clone: pipx install .
+pipx install git+https://github.com/dyingfunds/lutra    # or, from a clone: pipx install .
 lutra
 ```
 
